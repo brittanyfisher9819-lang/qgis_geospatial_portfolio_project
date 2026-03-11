@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Westview"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.79,
+              -1.34
+            ],
+            [
+              36.84,
+              -1.34
+            ],
+            [
+              36.84,
+              -1.29
+            ],
+            [
+              36.79,
+              -1.29
+            ],
+            [
+              36.79,
+              -1.34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Northgate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.85,
+              -1.28
+            ],
+            [
+              36.9,
+              -1.28
+            ],
+            [
+              36.9,
+              -1.23
+            ],
+            [
+              36.85,
+              -1.23
+            ],
+            [
+              36.85,
+              -1.28
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eastfield"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.9,
+              -1.34
+            ],
+            [
+              36.94,
+              -1.34
+            ],
+            [
+              36.94,
+              -1.29
+            ],
+            [
+              36.9,
+              -1.29
+            ],
+            [
+              36.9,
+              -1.34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.82,
+              -1.28
+            ],
+            [
+              36.87,
+              -1.28
+            ],
+            [
+              36.87,
+              -1.22
+            ],
+            [
+              36.82,
+              -1.22
+            ],
+            [
+              36.82,
+              -1.28
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Riverside"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.88,
+              -1.24
+            ],
+            [
+              36.94,
+              -1.24
+            ],
+            [
+              36.94,
+              -1.2
+            ],
+            [
+              36.88,
+              -1.2
+            ],
+            [
+              36.88,
+              -1.24
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

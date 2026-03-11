@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "service_name": "Central Clinic",
+        "category": "Health"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.83,
+          -1.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "service_name": "North Health Post",
+        "category": "Health"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.88,
+          -1.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "service_name": "East Service Hub",
+        "category": "Multi-service"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.92,
+          -1.3
+        ]
+      }
+    }
+  ]
+}
